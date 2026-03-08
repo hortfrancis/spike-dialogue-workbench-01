@@ -17,7 +17,7 @@ app.use(generateDialogueLineRouter);
 app.use(generatedFilesRouter);
 app.use(audioRouter);
 
-const PORT = Number(process.env.PORT) || 3001;
+const PORT = Number(process.env.PORT) || 3011;
 app.listen(PORT, () => {
   console.log(`Server listening at http://localhost:${PORT}`);
 });
