@@ -1,0 +1,23 @@
+meta {
+  name: Generate Dialogue Line
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/generate-dialogue-line
+  body: json
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "projectId": "demo-project",
+    "sectionId": "default-section",
+    "voice": "doctor",
+    "text": "Hello, this is a test line."
+  }
+}

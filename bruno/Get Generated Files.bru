@@ -1,0 +1,14 @@
+meta {
+  name: Get Generated Files
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{baseUrl}}/generated-files
+}
+
+params:query {
+  projectId: demo-project
+  sectionId: default-section
+}

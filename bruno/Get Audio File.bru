@@ -1,0 +1,15 @@
+meta {
+  name: Get Audio File
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/audio/:projectId/generated/dialogue/:sectionId/:filename
+}
+
+params:path {
+  projectId: demo-project
+  sectionId: default-section
+  filename: example.mp3
+}
