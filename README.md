@@ -13,7 +13,7 @@ Local full-stack dialogue workbench: paste dialogue text, split into lines, assi
 2. Backend env: copy `apps/api/.env.example` to `apps/api/.env` and set:
 
    - `ELEVENLABS_API_KEY` – your ElevenLabs API key
-   - `PORT` – optional, default `3001`
+   - `PORT` – optional, default `3011`
    - `PROJECT_ROOT` – path to this repo root (directory that contains `projects/`). Use `.` when running from the repo root, or an absolute path.
 
 ## Run
@@ -24,12 +24,12 @@ From the repo root:
 npm run dev
 ```
 
-This starts the API on port 3001 and the Vite frontend on port 5173. Open http://localhost:5173.
+This starts the API on port 3011 and the Vite frontend on port 5173. Open http://localhost:5173.
 
 Or run separately:
 
 - `npm run dev:api` – backend only
-- `npm run dev:web` – frontend only (proxies API requests to localhost:3001)
+- `npm run dev:web` – frontend only (proxies API requests to localhost:3011)
 
 ## Project structure
 
